@@ -2,7 +2,7 @@
 
 Design leader. 30 years of UX and product design across finance, telecom, healthcare, retail, and government. Dallas.
 
-Currently: Principal UX Designer/Architect, prototyping AI agents for network operations. Writer. Photographer. Raised in Lima, Peru.
+Currently: Principal UX Designer/Architect at AT&T, prototyping AI agents for network operations. Writer. Photographer. Raised in Lima, Peru.
 
 - Personal page: [micahboswell.design](https://micahboswell.design/)
 - Portfolio: [conscious-shell.com](https://conscious-shell.com)
