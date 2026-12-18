@@ -9,7 +9,7 @@ Currently: Principal UX Designer/Architect, prototyping AI agents for network op
 - Career site: [socraticstatic.github.io/resume](https://socraticstatic.github.io/resume/)
 - [LinkedIn](https://www.linkedin.com/in/micahboswell/)
 - [Unsplash](https://unsplash.com/@micahboswell)
-- [Goodreads](https://www.goodreads.com/author/show/20795967.Micah_Boswell)
+- [Claude](https://claude.ai/u/micahboswell)
 
 ## Chart color
 
