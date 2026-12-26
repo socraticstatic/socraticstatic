@@ -1,6 +1,6 @@
 # Micah Boswell
 
-Principal UX Designer/Architect. Thirty years of enterprise software, now where networks meet AI: finance, telecom, healthcare, retail, and government. Dallas.
+Principal UX Designer/Architect. Thirty years of enterprise software, now where networks meet AI. Finance, telecom, healthcare, retail, and government. Dallas.
 
 Currently prototyping AI agents for network operations. Writer. Photographer. Raised in Lima, Peru.
 
