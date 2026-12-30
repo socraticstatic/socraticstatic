@@ -43,11 +43,11 @@ Wednesdays after school were Wizardry, on the Apple IIs in the computer lab. My 
 | Atari 2600 | River Raid |
 | Commodore 64 | Uridium |
 | Nintendo | Genghis Khan |
-| Mac | The Ancient Art of War, Spaceship Warlock, Spaceward Ho!, Myst, Marathon 2: Durandal, Marathon Infinity |
+| Mac | The Ancient Art of War, Spaceship Warlock, Spaceward Ho!, Myst, Marathon 2: Durandal, Marathon Infinity, Myth Overlords |
 | Arcade | Asteroids, Galaga, Defender, Gorf, Polaris, Dragon's Lair |
 | PC | Deathtrack, Dune, World of Warcraft, Death Stranding, Elden Ring, Baldur's Gate 3 |
 | Console | Halo 2, Halo: Reach, Overwatch |
-| Tabletop | Risk, Axis & Allies |
+| Tabletop | Risk, Axis & Allies, Tactics III |
 
 <details>
 <summary>INSERT COIN</summary>
