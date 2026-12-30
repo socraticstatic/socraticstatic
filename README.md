@@ -24,7 +24,7 @@ Right now I'm prototyping AI agents for network operations. Away from that I wri
 
 ## Blade Runner
 
-My site, [conscious-shell.com](https://conscious-shell.com "Within cells interlinked."), has had its rain on it for a long time. So the police spinner was always going to land there. There are three of them now, from 2019, 2049 and 2099, and you can [open them, sit in them and fly them](https://socraticstatic.github.io/analog-teardowns/spinner/). The page says which parts are a guess.
+My site, [conscious-shell.com](https://conscious-shell.com "Within cells interlinked."), has had Blade Runner's rain on it for a long time. So the police spinner was always going to land there. There are three of them now, from 2019, 2049 and 2099, and you can [open them, sit in them and fly them](https://socraticstatic.github.io/analog-teardowns/spinner/). The page says which parts are a guess.
 
 ## Philosophy
 
